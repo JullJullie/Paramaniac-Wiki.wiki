@@ -26,6 +26,7 @@ Sword:  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
 [-Spoiler](https://imgur.com/QrVIRZ2)
 󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
 Axe:  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
+[-Spoiler](https://imgur.com/6E8nzqC)
 󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
 Pickaxe:  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
-![](https://imgur.com/6E8nzqC)
+[-Spoiler](https://imgur.com/psdDFRM)
