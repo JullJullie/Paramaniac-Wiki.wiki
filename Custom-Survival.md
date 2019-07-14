@@ -1,4 +1,11 @@
-**The Custom Survival page. If you are confused or need help, you'll hopefully find answers here.**
+**The Custom Survival page. If you are confused or need help, you'll hopefully find answers here.**󠇰    󠇰    󠇰    󠇰   
+  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰   
+  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰   
+  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
+󠇰    󠇰    󠇰    󠇰   
+  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰 **_`Recepies:`_**󠇰    󠇰    󠇰    󠇰   
+  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
+
   󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    **Ruby Gear**  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
 To get full "Ruby" gear (armor + tools) you need: _26 Rubies_. Use the Rubies to craft gear, same workbench-positions as default minecraft with the Rubies.  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰   
   󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰**Empress Of Uruguay Gear**
