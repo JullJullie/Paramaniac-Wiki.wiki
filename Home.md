@@ -9,6 +9,6 @@ Helmet:   󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰  
 Chestplate:  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
 [-Spoiler](https://imgur.com/hg4T5ZG  )󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
 Leggings:  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
-[-Spoiler](https://imgur.com/AaceXAI  󠇰  )  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
+[-Spoiler](https://imgur.com/AaceXAI)  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
 Boots:  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
 [-Spoiler](https://imgur.com/Q3EnOnn)
