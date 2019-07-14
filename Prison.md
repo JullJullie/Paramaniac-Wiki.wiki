@@ -1,1 +1,1 @@
-The Paramaniac Network Wiki-Page for out Prison server. 
+The Paramaniac Network Wiki-Page for our Prison server. 
