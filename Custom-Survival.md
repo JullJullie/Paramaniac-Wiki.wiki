@@ -1,4 +1,4 @@
-The Custom Survival page. If you are confused or need help, you'll hopefully find answers here.
+**The Custom Survival page. If you are confused or need help, you'll hopefully find answers here.**
 
   󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰**Empress Of Uruguay Gear**
   󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
