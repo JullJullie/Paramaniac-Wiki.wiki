@@ -1,8 +1,9 @@
 **The Custom Survival page. If you are confused or need help, you'll hopefully find answers here.**
-
+  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    **Ruby Gear**  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
+To get full "Ruby" gear (armor + tools) you need: _26 Rubies_ 
   󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰**Empress Of Uruguay Gear**
   󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
-To craft the Over Powered "Empress Of Uruguay" Gear (Armor + Sword) you need: _x24 Empress Of Uruguay_ and _x4 Redstone Dust_. IF you craft with the Minerals like normal diamond gear YOU'RE GOING TO GET _normal Diamond Gear_. You must add one redstone to the crafting table in order to get the OP gear.  
+To craft the OP full gear of "Empress Of Uruguay" (Armor + Tools) you need: _x26 Empress Of Uruguay_ and _x7 Ruby_. IF you craft with the Minerals like normal diamond gear YOU'RE GOING TO GET _normal Diamond Gear_. You must add one redstone to the crafting table in order to get the OP gear. "Empress Of Uruguay" are obtained when Mining Diamond ores. You'll have a 4% chance to get them every diamond ore mined. "Rubies" are obtained same way, but with redstone ores. They have a 5% chance of being obtained.
 
 Click the Spoilers to see recepies.
 
@@ -13,4 +14,6 @@ Chestplate:  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    �
 Leggings:  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
 [-Spoiler](https://imgur.com/AaceXAI)  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
 Boots:  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
-[-Spoiler](https://imgur.com/Q3EnOnn)
+[-Spoiler](https://imgur.com/Q3EnOnn)  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
+Sword:  󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰      󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    󠇰    
+[-Spoiler](https://imgur.com/QrVIRZ2)
